@@ -1,9 +1,9 @@
 ### Here are the projects for the Open Source workshop at UMM, Saturday Sept 13th:
 
-1. FreeDOS Wiki cleanup
+1. [FreeDOS Wiki](http://www.freedos.org/wiki/) cleanup
    * Language: no specific language required. 
    * Mentor: Jim Hall
-   * Description: TBA
+   * Description: The FreeDOS website has a bunch of Technical Notes that were originally saved from emails directly into text files. I prefer to move these into the FreeDOS Wiki where they can be more useful. The Technical Notes will need to be wiki-ized (i.e. editing, so they are short articles instead of long emails). There are 327 Technical Notes, but not all of them will make it into the FreeDOS Wiki. For each Technical Note, we'll need to read through the note, see if there's a topic about it already in the wiki - if not, we might create one based on the Technical Note. 
 
 2. FreeDOS News page
    * Language: PHP
