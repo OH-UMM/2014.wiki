@@ -1,19 +1,19 @@
 ### Here are the projects for the Open Source workshop at UMM, Saturday Sept 13th:
 
-1. [FreeDOS Wiki](http://www.freedos.org/wiki/) cleanup
+### [FreeDOS Wiki](http://www.freedos.org/wiki/) cleanup
    * Language: no specific language required. 
    * Mentor: Jim Hall
    * Description: The FreeDOS website has a bunch of Technical Notes that were originally saved from emails directly into text files. I prefer to move these into the FreeDOS Wiki where they can be more useful. The Technical Notes will need to be wiki-ized (i.e. editing, so they are short articles instead of long emails). There are 327 Technical Notes, but not all of them will make it into the FreeDOS Wiki. For each Technical Note, we'll need to read through the note, see if there's a topic about it already in the wiki - if not, we might create one based on the Technical Note. 
    * See [http://www.freedos.org/wiki/index.php/Technotes](http://www.freedos.org/wiki/index.php/Technotes)
 
-2. FreeDOS News page
+### FreeDOS News page
    * Language: PHP
    * Mentor: Jim Hall
    * Description: moving off the old code, and promoting the new News code as the basis of the front page news feed. This will require some refactoring of the existing News code, since it's a little kludgy. It's not very big code (it just displays a news feed, using MagpieRSS as the RSS aggregator) and should be do-able within an hour. The FreeDOS News page should display a feed of all news items from the SourceForge project news RSS, at [http://sourceforge.net/p/freedos/news/feed](http://sourceforge.net/p/freedos/news/feed). The SourceForge RSS links back to items in the SourceForge news system (no surprise there) but I prefer to have the FreeDOS News page link back to items on the FreeDOS News page. For example, rather than having a FreeDOS News item link to [http://sourceforge.net/p/freedos/news/2014/09/carbonos-based-on-freedos](http://sourceforge.net/p/freedos/news/2014/09/carbonos-based-on-freedos) it should link to something like [http://www.freedos.org/news/?item=2014/09/carbonos-based-on-freedos](http://www.freedos.org/news/?item=2014/09/carbonos-based-on-freedos)
 I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/news/rss.php](http://www.freedos.org/news/rss.php) but it was a quick effort, and I never went back to completely update the FreeDOS News page to use the new code. I'm still using a kludge mix of old and new code, so FreeDOS News items aren't actually linking back to the FreeDOS News page.
    * See [http://www.freedos.org/wiki/index.php/Newsitems](http://www.freedos.org/wiki/index.php/Newsitems)
 
-3. [http://sourceforge.net/projects/senetgame/](Senetgame) (GNU GPL).
+### [http://sourceforge.net/projects/senetgame/](Senetgame) (GNU GPL).
    * Language: Java (but item 4 is a possible artistic contribution; no language required)
    * Mentor: Elena Machkasova (suggested by Jim Hall)
    * Description: some known bugs/enhancements include: 
@@ -83,7 +83,7 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 
 `6. Add achievements. Some simple achievements might be "win as black," "win as white," "win before opponent moves any pieces off board," "win without falling in the water," etc. A longer-term project (outside of this event) would create a menu to view the available achievements, and mark the ones you've already earned.`
 
-4. AngularJS directive
+### AngularJS directive
    * Language: Javascript 
    * Mentors: Noah Keitel, Bejamin Kitt, KK Lamberty, Joe Einertson 
    * Description: Currently developers who can work with the MEAN stack (Mongo, Express, Angular, Node) are in high demand and low supply. We were thinking we could give student’s a glimpse of AngularJS by working with or creating an open source [directive](https://docs.angularjs.org/guide/directive). This would provide an encapsulated project which could be finished in a day, while also providing the students an opportunity to have their work get used in other Angular projects.
