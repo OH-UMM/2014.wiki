@@ -24,7 +24,7 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 
 3. [Update the program to use completely Free audio files.](https://github.com/OH-UMM/OH-UMM/issues/4)
 
-4. [Use completely Free audio files.](https://github.com/OH-UMM/OH-UMM/issues/5)
+4. [Update images.](https://github.com/OH-UMM/OH-UMM/issues/5)
 
 ​5. [Add different themes.](https://github.com/OH-UMM/OH-UMM/issues/6)
 
