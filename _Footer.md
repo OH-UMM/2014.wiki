@@ -1,6 +1,5 @@
 
-
-### Thank you for Attending our 2014 OpenHatch Event!
+## Thank you for Attending our 2014 OpenHatch Event!
 
 
 **Master Resources**
@@ -8,4 +7,4 @@
 * [Full Curriculum](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum)
 * [Lessons](http://openhatch.github.io/open-source-comes-to-campus/lessons/index.html)
 
-To the folks at openhatch who made the event possible, Thank YOU!
+###To the folks at OpenHatch who made the event possible, Thank YOU!
