@@ -40,6 +40,14 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
    * Mentors: Joe Beaver
    * Contribute to OpenHatch source or work on any python-based open source games, such as [ http://www.pygame.org/project-Squirrel+Eat+Squirrel-1853-.html]( http://www.pygame.org/project-Squirrel+Eat+Squirrel-1853-.html)
 
+### [WelcomeBot](https://github.com/shaunagm/WelcomeBot)
+   * Language: python
+   * Mentors: shauna (I am not at Morris, but you can ping me as shauna on IRC)
+   * WelcomeBot is a friendly IRCbot that welcomes newcomers into a channel.  There's more detail in [the README](https://github.com/shaunagm/WelcomeBot/blob/master/README.md).  This is a good project for folks who are interested in Python, how IRC works, or how to write test code.
+   * Issues to work on:
+1.  [Add a function that registers your nick](https://github.com/shaunagm/WelcomeBot/issues/32) - This is a good issue if you want to learn more about how IRC works.
+2.  [Making a mockup of the time variable](https://github.com/shaunagm/WelcomeBot/issues/33) - This is a good issue if you want to learn more about how unit testing works in python.
+3.  These two issues need to be reproduced: [spacing issue](https://github.com/shaunagm/WelcomeBot/issues/26) and ["connection reset by peer"](https://github.com/shaunagm/WelcomeBot/issues/27)
 
 ### Looking for more projects? Not sure where to start? Here are some more resources:
 
