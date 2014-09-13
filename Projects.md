@@ -13,75 +13,22 @@
 I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/news/rss.php](http://www.freedos.org/news/rss.php) but it was a quick effort, and I never went back to completely update the FreeDOS News page to use the new code. I'm still using a kludge mix of old and new code, so FreeDOS News items aren't actually linking back to the FreeDOS News page.
    * See [http://www.freedos.org/wiki/index.php/Newsitems](http://www.freedos.org/wiki/index.php/Newsitems)
 
-### [http://sourceforge.net/projects/senetgame/](Senetgame) (GNU GPL).
+### [Senetgame](http://sourceforge.net/projects/senetgame/) (GNU GPL).
    * Language: Java (but item 4 is a possible artistic contribution; no language required)
    * Mentor: Elena Machkasova (suggested by Jim Hall)
    * Description: some known bugs/enhancements include: 
 
-`1. Fix the build so that the game runs via Java ("java -jar ..") rather than relying on the compiled  Senet.exe Windows binary.`
+1. [Fix the build.](https://github.com/OH-UMM/OH-UMM/issues/2)
 
-`2. Remove the dependency to do an exec() to switch between menu (Senet.jar) and game (Senet.exe). Here are the instances (3 files):`
+2. [Remove the dependency to do an exec() to switch between menu (Senet.jar) and game (Senet.exe).](https://github.com/OH-UMM/OH-UMM/issues/3)
 
-`$ find source/ -type f -exec fgrep Runtime.getRuntime {} \; -print`
-        `Process p = Runtime.getRuntime().exec("Senet.exe");`
+3. [Update the program to use completely Free audio files.](https://github.com/OH-UMM/OH-UMM/issues/4)
 
-`source/menu src/MenuFrame.java`
-        `Process p = Runtime.getRuntime().exec("java -jar Senet.jar");`
+4. [Use completely Free audio files.](https://github.com/OH-UMM/OH-UMM/issues/5)
 
-`source/Senet.pde`
-        `Process p = Runtime.getRuntime().exec("java -jar Senet.jar");`
-`source/Senet.java`
+​5. [Add different themes.](https://github.com/OH-UMM/OH-UMM/issues/6)
 
-
-`3. Update the program to use completely Free audio files, rather than MP3 and WAV (neither is completely Free - see wikipedia). This would require finding new audio files to replace the MP3 and WAV files, perhaps in AU or OGG. Here are the instances of PlaySound (1 file):`
-
-`$ fgrep -i playsound *java */*java`
-
-`Senet.java:    standard.PlaySound("data\\sound\\Touching Moments.mp3");`
-
-`Senet.java:    standard.PlaySound("data\\sound\\Alchemists Tower.mp3");`
-
-`Senet.java:  public void PlaySound(String s)`
-
-`Senet.java:    standard.PlaySound("data\\sound\\throwSound.wav");`
-
-`Senet.java:        standard.PlaySound("data\\sound\\illegalTurn.wav");`
-
-`Senet.java:    standard.PlaySound("data\\sound\\swapSound.wav");`
-
-`4. Update the images.  The game only uses PNG images; here are the instances (2 files):`
-`$ fgrep -i png *java */*java`
-
-`Senet.java:  javax.swing.ImageIcon titlebaricon = new javax.swing.ImageIcon(loadBytes("data\\img\\ankhIcon.png"));`
-
-`Senet.java:    standard.GetWinner("lightwins.png");`
-
-`Senet.java:    standard.GetWinner("darkwins.png");`
-
-`Senet.java:    DrawImage("data\\img\\ankh.png",5 * rectWidth,rectHeight * 1);`
-
-`Senet.java:    DrawImage("data\\img\\vulture.png",5 * rectWidth,rectHeight * 2);`
-
-`Senet.java:    DrawImage("data\\img\\water.png",6 * rectWidth,rectHeight * 2);`
-
-`Senet.java:    DrawImage("data\\img\\stones.png",7 * rectWidth,rectHeight * 2);`
-
-`Senet.java:    DrawImage("data\\img\\eye.png",8 * rectWidth,rectHeight * 2);`
-
-`menu src/MenuFrame.java:        setIconImage(new javax.swing.ImageIcon(getClass().getResource("/ankhIcon.png")).getImage());`
-
-`menu src/MenuFrame.java:        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/hiero1.png"))); // NOI18N`
-
-`menu src/MenuFrame.java:        jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/hiero2.png"))); // NOI18N`
-
-`menu src/MenuFrame.java:        jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/title.PNG"))); // NOI18N`
-
-`menu src/MenuFrame.java:        aboutLabel.setIcon(new javax.swing.ImageIcon(getClass().getResource("/aboutImage.PNG"))); // NOI18N`
-`​`
-
-`​5. Add different themes. This builds on #4. It would be cool to add a variable into the path to the graphics images. Instead of "data/img/ankhIcon.png" use something like "data/themes/default/ankhIcon.png" and "data/themes/modern/ankhIcon.png" and "data/themes/neon/ankhIcon.png". For a quick fix, the theme could be hardcoded, or set as an environment variable. As a longer-term project (something a student might do outside of this event) would create an Options menu to set the theme.`
-
-`6. Add achievements. Some simple achievements might be "win as black," "win as white," "win before opponent moves any pieces off board," "win without falling in the water," etc. A longer-term project (outside of this event) would create a menu to view the available achievements, and mark the ones you've already earned.`
+6. [Add achievements.](https://github.com/OH-UMM/OH-UMM/issues/7)
 
 ### AngularJS directive
    * Language: Javascript 
