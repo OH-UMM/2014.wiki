@@ -19,22 +19,32 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 `1. Fix the build so that the game runs via Java ("java -jar ..") rather than relying on the compiled  Senet.exe Windows binary.`
 
 `2. Remove the dependency to do an exec() to switch between menu (Senet.jar) and game (Senet.exe). Here are the instances (3 files):`
+
 `$ find source/ -type f -exec fgrep Runtime.getRuntime {} \; -print`
         `Process p = Runtime.getRuntime().exec("Senet.exe");`
+
 `source/menu src/MenuFrame.java`
         `Process p = Runtime.getRuntime().exec("java -jar Senet.jar");`
+
 `source/Senet.pde`
         `Process p = Runtime.getRuntime().exec("java -jar Senet.jar");`
 `source/Senet.java`
 
 
 `3. Update the program to use completely Free audio files, rather than MP3 and WAV (neither is completely Free - see wikipedia). This would require finding new audio files to replace the MP3 and WAV files, perhaps in AU or OGG. Here are the instances of PlaySound (1 file):`
+
 `$ fgrep -i playsound *java */*java`
+
 `Senet.java:    standard.PlaySound("data\\sound\\Touching Moments.mp3");`
+
 `Senet.java:    standard.PlaySound("data\\sound\\Alchemists Tower.mp3");`
+
 `Senet.java:  public void PlaySound(String s)`
+
 `Senet.java:    standard.PlaySound("data\\sound\\throwSound.wav");`
+
 `Senet.java:        standard.PlaySound("data\\sound\\illegalTurn.wav");`
+
 `Senet.java:    standard.PlaySound("data\\sound\\swapSound.wav");`
 
 
