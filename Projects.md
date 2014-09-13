@@ -30,7 +30,7 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 
 6. [Add achievements.](https://github.com/OH-UMM/OH-UMM/issues/7)
 
-### Control an ARDrone using AngularJS & NodeJS (AngularJS directives)
+### Interface with an ARDrone using AngularJS & NodeJS (Learn about: AngularJS directives)
    * Language: Javascript 
    * Mentors: Noah Keitel, Bejamin Kitt, KK Lamberty, Joe Einertson 
    * Description: Currently developers who can work with the MEAN stack (Mongo, Express, Angular, Node) are in high demand and low supply. We were thinking we could give student’s a glimpse of AngularJS by working with or creating an open source [directive](https://docs.angularjs.org/guide/directive). This would provide an encapsulated project which could be finished in a day, while also providing the students an opportunity to have their work get used in other Angular projects.
