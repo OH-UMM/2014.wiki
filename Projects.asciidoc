@@ -82,7 +82,6 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 `​5. Add different themes. This builds on #4. It would be cool to add a variable into the path to the graphics images. Instead of "data/img/ankhIcon.png" use something like "data/themes/default/ankhIcon.png" and "data/themes/modern/ankhIcon.png" and "data/themes/neon/ankhIcon.png". For a quick fix, the theme could be hardcoded, or set as an environment variable. As a longer-term project (something a student might do outside of this event) would create an Options menu to set the theme.`
 
 `6. Add achievements. Some simple achievements might be "win as black," "win as white," "win before opponent moves any pieces off board," "win without falling in the water," etc. A longer-term project (outside of this event) would create a menu to view the available achievements, and mark the ones you've already earned.``
-
 4. AngularJS directive
    * Language: Javascript 
    * Mentors: Noah Keitel, Bejamin Kitt, KK Lamberty, Joe Einertson 
