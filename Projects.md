@@ -13,7 +13,7 @@
 I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/news/rss.php](http://www.freedos.org/news/rss.php) but it was a quick effort, and I never went back to completely update the FreeDOS News page to use the new code. I'm still using a kludge mix of old and new code, so FreeDOS News items aren't actually linking back to the FreeDOS News page.
    * See [http://www.freedos.org/wiki/index.php/Newsitems](http://www.freedos.org/wiki/index.php/Newsitems)
 
-3. Bug fixes in [http://sourceforge.net/projects/senetgame/](Senetgame) (GNU GPL).
+3. [http://sourceforge.net/projects/senetgame/](Senetgame) (GNU GPL).
    * Language: Java (but item 4 is a possible artistic contribution; no language required)
    * Mentor: Elena Machkasova (suggested by Jim Hall)
    * Description: some known bugs/enhancements include: 
