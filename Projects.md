@@ -20,13 +20,13 @@ I wrote code to munge the SourceForge RSS to do this [http://www.freedos.org/new
 
 1. [Fix the build.](https://github.com/OH-UMM/OH-UMM/issues/2)
 
-2. [Remove the dependency to do an exec() to switch between menu (Senet.jar) and game (Senet.exe).](https://github.com/OH-UMM/OH-UMM/issues/3)
+2. [Remove the dependency to switch between menu and game.](https://github.com/OH-UMM/OH-UMM/issues/3)
 
 3. [Update the program to use completely Free audio files.](https://github.com/OH-UMM/OH-UMM/issues/4)
 
 4. [Update images.](https://github.com/OH-UMM/OH-UMM/issues/5)
 
-​5. [Add different themes.](https://github.com/OH-UMM/OH-UMM/issues/6)
+5. [Add different themes.](https://github.com/OH-UMM/OH-UMM/issues/6)
 
 6. [Add achievements.](https://github.com/OH-UMM/OH-UMM/issues/7)
 
