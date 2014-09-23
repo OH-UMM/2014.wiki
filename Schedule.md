@@ -1,5 +1,4 @@
 
-
 ###10:30 am to 11 am / Introductions - And Snacks!
 Meet your mentors and fellow students and enjoy some snacks.
 
@@ -59,3 +58,15 @@ Already have a plan? Great! Otherwise, find a friend to work with and check out 
 Network with your other Openhatch peers, and discuss the day so far.
 
 ###3:30 pm to 5:00 pm / Contribute More!!
+
+
+
+
+
+***
+###Thank you again for coming to our OpenHatch Event!
+
+**Master Resources for Future Reference**
+* [Computer Setup](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum/Laptop_setup)
+* [Full Curriculum](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Curriculum)
+* [Lessons](http://openhatch.github.io/open-source-comes-to-campus/lessons/index.html)
