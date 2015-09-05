@@ -1,4 +1,4 @@
-![MorrisOpenHatch](![OpenHatch](http://www.acm.uiuc.edu/conference/2012/img/openhatch-logo.png)
+![MorrisOpenHatch](https://avatars0.githubusercontent.com/u/8592251?v=3&s=460)
 
 
 ![OpenHatch](http://www.acm.uiuc.edu/conference/2012/img/openhatch-logo.png)
